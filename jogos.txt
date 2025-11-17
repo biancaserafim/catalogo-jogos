@@ -1,0 +1,6 @@
+Zelda: Breath of the Wild|Switch|2017|95|N||0001-01-01 00:00:00
+FIFA 23|PS5|2022|80|N||0001-01-01 00:00:00
+Mario Kart 8|Switch|2014|90|N||0001-01-01 00:00:00
+God of War|PS4|2018|97|N||0001-01-01 00:00:00
+Halo Infinite|Xbox Series X|2021|88|N||0001-01-01 00:00:00
+Super Mario Odyssey|Switch|2017|96|S|Bianca|2025-11-16 22:40:58

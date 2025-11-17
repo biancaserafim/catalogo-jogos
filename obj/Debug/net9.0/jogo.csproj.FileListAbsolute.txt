@@ -1,0 +1,14 @@
+C:\Users\bianc\Downloads\jogo\jogo\bin\Debug\net9.0\jogo.exe
+C:\Users\bianc\Downloads\jogo\jogo\bin\Debug\net9.0\jogo.deps.json
+C:\Users\bianc\Downloads\jogo\jogo\bin\Debug\net9.0\jogo.runtimeconfig.json
+C:\Users\bianc\Downloads\jogo\jogo\bin\Debug\net9.0\jogo.dll
+C:\Users\bianc\Downloads\jogo\jogo\bin\Debug\net9.0\jogo.pdb
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.AssemblyInfoInputs.cache
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.AssemblyInfo.cs
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.csproj.CoreCompileInputs.cache
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.dll
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\refint\jogo.dll
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.pdb
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\jogo.genruntimeconfig.cache
+C:\Users\bianc\Downloads\jogo\jogo\obj\Debug\net9.0\ref\jogo.dll
